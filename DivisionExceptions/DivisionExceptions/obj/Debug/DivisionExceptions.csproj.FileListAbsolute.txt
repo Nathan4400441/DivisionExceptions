@@ -1,0 +1,7 @@
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\bin\Debug\DivisionExceptions.exe.config
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\bin\Debug\DivisionExceptions.exe
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\bin\Debug\DivisionExceptions.pdb
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\obj\Debug\DivisionExceptions.csproj.AssemblyReference.cache
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\obj\Debug\DivisionExceptions.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\obj\Debug\DivisionExceptions.exe
+C:\Users\admin\Downloads\DivisionExceptions\DivisionExceptions\obj\Debug\DivisionExceptions.pdb
